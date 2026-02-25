@@ -1,0 +1,110 @@
+:root {
+  --background-color: hsl(0, 0%, 8%);
+  --primary-color: hsl(0, 0%, 12%);
+  --button-color: hsl(0, 0%, 20%);
+  --accent-color: hsl(75, 94%, 57%);
+  --text-color: hsl(0, 0%, 100%);
+
+  --font-size-p: 14px;
+  --font-size-h1: 32px;
+  --font-size-h2: 14px;
+  --font-family: "Inter", sans-serif;
+  --font-weight: 400;
+  --font-weight-md: 600;
+  --font-weight-lg: 700;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-family);
+  font-optical-sizing: auto;
+  font-weight: var(--font-weight);
+  font-style: normal;
+}
+
+a {
+  all: unset;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  max-height: 100vh;
+  text-align: center;
+  margin: 20px;
+}
+
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-md);
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-lg);
+}
+
+p {
+  font-size: var(--font-size-p);
+  margin-top: 35px;
+}
+
+.button {
+  background-color: var(--button-color);
+  margin-top: 1em;
+  border: none;
+  color: var(--text-color);
+  width: 100%;
+  padding: 10px 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.main-box a {
+  display: block;
+  width: 100%;
+}
+
+.button:hover,
+.button:focus {
+  background-color: var(--accent-color);
+  color: black;
+}
+
+img {
+  border-radius: 50%;
+  width: 5em;
+  height: auto;
+}
+
+.location {
+  color: var(--accent-color);
+}
+
+.flex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-box {
+  /* max-width: 1000px; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  background-color: var(--primary-color);
+  border-radius: 10px;
+  /* margin: 50px 0; */
+}
+
+.outline {
+  outline: 1px solid red;
+}
+
+.attribution {
+  margin: 1em;
+}
